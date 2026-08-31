@@ -3,49 +3,360 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do List App</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="HUT9 - Powering Tomorrow. Premium technology solutions for the future.">
+    <meta name="theme-color" content="#1a1a1a">
+    <title>HUT9 - Powering Tomorrow</title>
+    <link rel="stylesheet" href="css/hut9-style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/hut9-logo.svg">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>My To-Do List</h1>
-            <p class="subtitle">Stay organized and productive</p>
-        </header>
-
-        <div class="input-section">
-            <form id="todoForm">
-                <div class="input-wrapper">
-                    <input
-                        type="text"
-                        id="todoInput"
-                        placeholder="Add a new task..."
-                        autocomplete="off"
-                    />
-                    <button type="submit" class="btn btn-add">Add Task</button>
-                </div>
-            </form>
-        </div>
-
-        <div class="filter-section">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="active">Active</button>
-            <button class="filter-btn" data-filter="completed">Completed</button>
-        </div>
-
-        <div class="todo-section">
-            <ul id="todoList" class="todo-list"></ul>
-            <div id="emptyState" class="empty-state">
-                <p>No tasks yet. Add one to get started!</p>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/hut9-logo.svg" alt="HUT9 Logo" class="logo-img">
+                <span class="logo-text">HUT9</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#technology" class="nav-link">Technology</a></li>
+                <li class="nav-item"><a href="#products" class="nav-link">Products</a></li>
+                <li class="nav-item"><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li class="nav-item"><a href="#why-hut9" class="nav-link">Why HUT9</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
+    </nav>
 
-        <footer class="todo-footer">
-            <span id="taskCount" class="task-count">0 tasks</span>
-            <button id="clearCompleted" class="btn btn-clear">Clear Completed</button>
-        </footer>
-    </div>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">HUT9</h1>
+            <p class="hero-subtitle">POWERING TOMORROW</p>
+            <p class="hero-description">
+                Advanced technology solutions designed to push the boundaries of what's possible. 
+                We engineer premium systems for the next generation of digital infrastructure.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Get Started</button>
+                <button class="btn btn-secondary">Explore Packages</button>
+            </div>
+        </div>
+        <div class="hero-background"></div>
+    </section>
 
-    <script src="js/app.js"></script>
+    <!-- About HUT9 Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About HUT9</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        HUT9 is a forward-thinking technology company dedicated to developing cutting-edge solutions 
+                        that power the infrastructure of tomorrow. Our team of engineers and technologists work to create 
+                        systems that are both powerful and elegant.
+                    </p>
+                    <p>
+                        With a focus on innovation and reliability, we build technology that enables organizations to 
+                        scale, optimize, and achieve their most ambitious goals. Every solution we create is engineered 
+                        with precision and designed for long-term success.
+                    </p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-number">500+</div>
+                        <div class="highlight-label">Clients Worldwide</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-number">99.9%</div>
+                        <div class="highlight-label">Uptime Guarantee</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-number">24/7</div>
+                        <div class="highlight-label">Support Available</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Technology</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">⚡</div>
+                    <h3>High Performance</h3>
+                    <p>Lightning-fast processing with optimized architecture for maximum efficiency and minimal latency.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🔒</div>
+                    <h3>Enterprise Security</h3>
+                    <p>Military-grade encryption and security protocols to protect your data and ensure compliance.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">📈</div>
+                    <h3>Scalability</h3>
+                    <p>Seamlessly scale from thousands to millions of operations with our distributed infrastructure.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🔧</div>
+                    <h3>Advanced Automation</h3>
+                    <p>Intelligent systems that automate complex processes and optimize resource allocation in real-time.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🌐</div>
+                    <h3>Global Infrastructure</h3>
+                    <p>Distributed across multiple continents with redundancy and failover for uninterrupted service.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">📊</div>
+                    <h3>Real-Time Analytics</h3>
+                    <p>Advanced monitoring and analytics to provide insights and control over your operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products/Packages Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Products & Packages</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Starter</h3>
+                        <p class="product-price">Custom Pricing</p>
+                    </div>
+                    <div class="product-features">
+                        <ul>
+                            <li>✓ Core infrastructure access</li>
+                            <li>✓ Basic monitoring dashboard</li>
+                            <li>✓ Email support</li>
+                            <li>✓ Monthly reporting</li>
+                            <li>✓ API access</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary">Learn More</button>
+                </div>
+
+                <div class="product-card featured">
+                    <div class="featured-badge">MOST POPULAR</div>
+                    <div class="product-header">
+                        <h3>Professional</h3>
+                        <p class="product-price">Custom Pricing</p>
+                    </div>
+                    <div class="product-features">
+                        <ul>
+                            <li>✓ Advanced infrastructure</li>
+                            <li>✓ Real-time analytics</li>
+                            <li>✓ Priority support</li>
+                            <li>✓ Daily reporting</li>
+                            <li>✓ Custom integrations</li>
+                            <li>✓ Dedicated account manager</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-header">
+                        <h3>Enterprise</h3>
+                        <p class="product-price">Custom Pricing</p>
+                    </div>
+                    <div class="product-features">
+                        <ul>
+                            <li>✓ Full infrastructure access</li>
+                            <li>✓ Custom analytics suite</li>
+                            <li>✓ 24/7 dedicated support</li>
+                            <li>✓ Real-time reporting</li>
+                            <li>✓ White-label options</li>
+                            <li>✓ Custom SLA agreement</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-secondary">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How HUT9 Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How HUT9 Works</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Connect</h3>
+                    <p>Set up your account and connect HUT9 to your existing systems. Integration takes minutes with our flexible API.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Configure</h3>
+                    <p>Customize settings and parameters to match your unique requirements. Our platform adapts to your workflow.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Optimize</h3>
+                    <p>Leverage our advanced tools to optimize performance and efficiency across your operations.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Grow</h3>
+                    <p>Scale your operations confidently with our robust infrastructure designed for unlimited growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose HUT9 Section -->
+    <section id="why-hut9" class="why-hut9">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose HUT9</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Industry Leaders</h3>
+                    <p>Our team comprises experts with decades of combined experience in technology and infrastructure.</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Proven Reliability</h3>
+                    <p>Trusted by businesses worldwide for consistent uptime and dependable performance.</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Premium Support</h3>
+                    <p>Dedicated support team available around the clock to assist with any questions or issues.</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Continuous Innovation</h3>
+                    <p>Regular updates and new features keep your systems at the cutting edge of technology.</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Clear, honest pricing with no hidden fees. Pay only for what you use.</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Flexible Solutions</h3>
+                    <p>Customizable packages designed to fit organizations of all sizes and industries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Talk</h3>
+                    <p>Have questions about HUT9? Our team is ready to help you find the perfect solution for your needs.</p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <strong>Email:</strong>
+                            <a href="mailto:info@hut9.com">info@hut9.com</a>
+                        </div>
+                        <div class="contact-method">
+                            <strong>Business Inquiries:</strong>
+                            <a href="mailto:business@hut9.com">business@hut9.com</a>
+                        </div>
+                        <div class="contact-method">
+                            <strong>Support:</strong>
+                            <a href="mailto:support@hut9.com">support@hut9.com</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>HUT9</h4>
+                    <p>Powering Tomorrow. Premium technology solutions for the future.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#products">Pricing</a></li>
+                        <li><a href="#technology">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#why-hut9">Why HUT9</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HUT9. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/hut9-main.js"></script>
 </body>
 </html>
